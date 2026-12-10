@@ -1,0 +1,6 @@
+{
+  "appId": "com.xaladin.terrapixel",
+  "appName": "AETHERIA",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
